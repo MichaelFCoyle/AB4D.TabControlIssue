@@ -1,0 +1,26 @@
+<UserControl 
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+    xmlns:avaloniaUi="clr-namespace:Ab4d.SharpEngine.AvaloniaUI;assembly=Ab4d.SharpEngine.AvaloniaUI"
+    x:Class="AB4D.TabControlIssue._3DControl">
+    
+    <Grid Name="RootGrid" DockPanel.Dock="Top">
+      <Border>
+        <Border.Background>
+          <LinearGradientBrush StartPoint="0%,0%" EndPoint="0%,100%">
+            <GradientStop Offset="0" Color="White" />
+            <GradientStop Offset="1" Color="LightSkyBlue" />
+          </LinearGradientBrush>
+        </Border.Background>
+      </Border>
+
+      <avaloniaUi:SharpEngineSceneView x:Name="MainSceneView" 
+        PresentationType="SharedTexture" 
+        StopRenderingWhenHidden="true" />
+
+    </Grid>  
+
+</UserControl>

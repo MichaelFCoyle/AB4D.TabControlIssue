@@ -1,0 +1,53 @@
+<UserControl 
+    xmlns="https://github.com/avaloniaui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+    mc:Ignorable="d" d:DesignWidth="800" d:DesignHeight="450"
+    x:Class="AB4D.TabControlIssue.UIControl">
+    <DockPanel>
+	    <StackPanel Orientation="Horizontal" Margin="5" DockPanel.Dock="Top">
+                
+            <Button Background="Transparent"> 
+                <Button.Content>
+                  <StackPanel Width="48">
+        		        <Image Width="32" Height="32" Source="avares://AB4D.TabControlIssue/Resources/FolderOpened_48x.png" />
+                    <TextBlock HorizontalAlignment="Center">Open</TextBlock>
+                  </StackPanel>
+                </Button.Content>
+            </Button>
+
+            <Button Background="Transparent">
+                <Button.Content>
+                    <StackPanel Width="48">
+        		        <Image Width="32" Height="32" Source="avares://AB4D.TabControlIssue/Resources/Save_48x.png" />
+                    <TextBlock HorizontalAlignment="Center">Save</TextBlock>
+                    </StackPanel>
+                </Button.Content>
+            </Button>
+
+            <Panel Width="2" Background="#D3D3D3" Height="60" Margin="5,0,5,0"/>
+
+            <StackPanel Height="36" Margin="0">
+                <StackPanel Orientation="Horizontal" >
+                    <TextBlock FontSize="12" VerticalAlignment="Center" Width="75"  Text="Start Time:" /> 
+                    <Label Width="160" Height="22" BorderThickness="1" BorderBrush="{DynamicResource DockThemeBorderLowBrush}" VerticalAlignment="Center" FontFamily="Consolas" Content="12:00:00" />
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="0" Height="25">
+                    <TextBlock FontSize="12" VerticalAlignment="Center" Width="75" Text="Duration:" /> 
+                    <Label Width="100" Height="22" BorderThickness="1" BorderBrush="{DynamicResource DockThemeBorderLowBrush}" VerticalAlignment="Center" FontFamily="Consolas" Content="12:00:00" />
+                </StackPanel>
+            </StackPanel>
+
+          <Panel Width="2" Background="#D3D3D3" Height="60" Margin="5,0,5,0"/>
+
+        </StackPanel>
+
+        <Separator Background="#D3D3D3" DockPanel.Dock="Top" />
+
+        <Panel>
+
+        </Panel>
+    </DockPanel>
+
+</UserControl>
